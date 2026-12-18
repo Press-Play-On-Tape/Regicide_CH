@@ -1,0 +1,18 @@
+{
+  "id": "regicide",
+  "title": "REGICIDE",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "A co-operative card game for one or two players. Defeat the twelve corrupt Jacks, Queens and Kings using the powers of your cards' suits, and survive each enemy's attack back.",
+  "genre": "Card",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "LEFT / RIGHT", "action": "Move along your hand and to the buttons"},
+    {"control": "UP", "action": "Choose a card; when suffering damage, discard it"},
+    {"control": "DOWN", "action": "Put a chosen card back"},
+    {"control": "A", "action": "Attack, Yield or Refill; start / confirm"},
+    {"control": "B", "action": "In the menu: back to the title"},
+    {"control": "UP / DOWN", "action": "On the title: music, effects, both or none"},
+    {"control": "START", "action": "Skip the splash (hold 3 s: back to the game menu)"}
+  ]
+}
